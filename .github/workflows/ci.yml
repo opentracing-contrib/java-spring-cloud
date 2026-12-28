@@ -81,7 +81,7 @@ jobs:
         run: ./mvnw clean install
 
       - name: Submit dependency graph
-        uses: advanced-security/maven-dependency-submission-action@v5
+        uses: advanced-security/maven-dependency-submission-action@v6
         if: github.event_name == 'push'
 
   classpath:
